@@ -507,7 +507,7 @@ wheels = [
 
 [[package]]
 name = "streamlit"
-version = "1.68.0"
+version = "1.69.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "altair" },
@@ -526,12 +526,12 @@ dependencies = [
     { name = "starlette" },
     { name = "typing-extensions" },
     { name = "uvicorn" },
-    { name = "watchdog", marker = "sys_platform != 'darwin'" },
+    { name = "watchdog", marker = "sys_platform != 'emscripten'" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5d/22/8cc62ee6acedc71fde1cbfcbfc63af8a56909f0a4e651b2866e242b1a202/streamlit-1.68.0.tar.gz", hash = "sha256:c8801d954f35dc7428bfa6caf19f341b90e0646862da6bfd12e94144f0b2ba59", size = 10856346, upload-time = "2026-12-01T21:32:25.865Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/55/69/ad1b322ef5ec2bd5497b075f04ac70b797ed483585591fb229c94bc14c21/streamlit-1.69.0.tar.gz", hash = "sha256:c2eb1bbbbe9a4a8a7b07e8aee4603d2893d5a9ff65778c036e8e120f8d13e245", size = 11016795, upload-time = "2026-12-21T20:47:20.527Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d0/65/14b7bc96713115044de2728cc07534365f1eba880de20f6f9fa0f1869110/streamlit-1.68.0-py3-none-any.whl", hash = "sha256:b2948b95574fcd2b70471b81d2fbade50ee1a5b56aefb914516940207b775381", size = 11437170, upload-time = "2026-12-01T21:32:22.902Z" },
+    { url = "https://files.pythonhosted.org/packages/c8/2a/071a06c3012192266aca9d484c4fb7ee705808d5689dd39fe4b6c5e92068/streamlit-1.69.0-py3-none-any.whl", hash = "sha256:141cc23eab15e9f06b117e3cc77b9686b28675eee2a9e5d995c24c2fe8355296", size = 11570554, upload-time = "2026-12-21T20:47:18.399Z" },
 ]
 
 [[package]]
